@@ -2,6 +2,8 @@
 
 **A paper-trading app for crypto, US stocks and Indonesian stocks.** Start with $10,000 of practice money, place market and limit orders, and follow your profit and loss. No real money, broker or wallet is involved.
 
+**Live demo: [ecloud-six.vercel.app](https://ecloud-six.vercel.app)**
+
 ![eCloud promo](assets/promo/ecloud-promo.gif)
 
 > The source code is in a private repository. This repository is the public showcase: previews, screenshots, features and the tech stack.
